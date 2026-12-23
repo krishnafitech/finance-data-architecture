@@ -2,8 +2,6 @@
 
 Reference architectures and design notes for finance data across ERP, EPM, BI and AI. Covers how actuals, workforce data and master data move between systems such as Workday Financials, Workday HCM, Workday Adaptive Planning, OneStream and Oracle EPM Cloud, and where AI fits.
 
-By Krishna Singh, Solution Architect in ERP, EPM and FP&A.
-
 ## Contents
 | # | Topic | What it covers |
 |---|---|---|
