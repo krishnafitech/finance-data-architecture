@@ -28,4 +28,5 @@ Finance systems architects, FP&A leads, ERP and EPM consultants, and data engine
 - [workday-integration-patterns](https://github.com/krishnafitech/workday-integration-patterns)
 
 ## License
-MIT
+
+MIT. Copyright (c) 2026 Krishna Singh. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).
